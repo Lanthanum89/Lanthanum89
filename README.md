@@ -2,7 +2,7 @@
 
 ## ⭐️ Power Platform Developer by day, hobbyist app and game dev by night.
 
-I build practical business tools, automation flows and data-driven apps using TypeScript, Dataverse, Power Automate, Node.js and the wider Power Platform. Outside work, I make small apps, experiments and games across Python, C#, JavaScript, Unreal Engine and Godot.
+At work I build and maintain Power Apps for client businesses, mostly TypeScript code apps and legacy Canvas Apps on Dataverse, tied together with Power Automate, custom connectors and SharePoint. Outside work, I make small apps, experiments and games across TypeScript, JavaScript, Python and C#.
 
 I like projects that mix logic, data, UI polish and a bit of chaos. Open source enthusiast.
 
@@ -12,11 +12,13 @@ Parent of a young child with Type 1 Diabetes. Interested in diabetes data, CGM i
 Data science, machine learning, statistical analysis, game dev, full-stack development and quantum computing. 
 
 ### Recent projects
-- [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel chess with blobby characters instead of pieces, tablet-first PWA ([repo](https://github.com/Lanthanum89/squishy-chess))
-- [Swim Progression App](https://lanthanum89.github.io/Swim-Progression-App/): log swims and watch your distance move along real-world routes like the English Channel ([repo](https://github.com/Lanthanum89/Swim-Progression-App))
-- [Dobble Algorithm](https://lanthanum89.github.io/dobble-algorithm/): Dobble deck generation using projective plane geometry, plus an offline PWA to build a deck from your own photos ([repo](https://github.com/Lanthanum89/dobble-algorithm))
-- [Squish Pop](https://lanthanum89.github.io/squish-pop/): kawaii balloon-popping PWA for kids ([repo](https://github.com/Lanthanum89/squish-pop))
-- [Binary Clock](https://github.com/Lanthanum89/binary-clock): web, PowerShell, Windows and Android versions
+- [T1D Football Academy](https://lanthanum89.github.io/t1d-football-academy/): installable football-themed learning app for young children living with type 1 diabetes ([repo](https://github.com/Lanthanum89/t1d-football-academy))
+- [Sound Stars](https://lanthanum89.github.io/Sound-Stars/) (WIP): phonics flashcards for the UK Year 1 phonics screening check ([repo](https://github.com/Lanthanum89/Sound-Stars))
+- [ThinkStation](https://lanthanum89.github.io/ThinkStation/): retro puzzle game inspired by 1990s electronic tabletop games, with timed word, number and conundrum rounds ([repo](https://github.com/Lanthanum89/ThinkStation))
+- [Sort Grid](https://lanthanum89.github.io/sort-grid/): F1-themed sorting algorithm visualiser with synchronised JavaScript, Python and C# source ([repo](https://github.com/Lanthanum89/sort-grid))
+- [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel chess with blobby characters instead of pieces, tablet-first PWA, plus a [football edition](https://lanthanum89.github.io/football-chess/) ([repo](https://github.com/Lanthanum89/squishy-chess))
+- [The Bindicator](https://lanthanum89.github.io/the-Bindicator/) (WIP): neighbourhood bin day checker with colour-coded collections and a full calendar ([repo](https://github.com/Lanthanum89/the-Bindicator))
+- [Audio Visualiser](https://github.com/Lanthanum89/audio-visualiser): local, installable visualiser for whatever the computer is playing
 
 ### Background
 Chemistry graduate turned developer, mixing analytical precision with creative problem-solving.
@@ -28,6 +30,9 @@ Once won a poetry competition about hybrid buses...
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/codermumuk) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laura-norwood-4024a525b/) 
 
 # 💻 Tech Stack:
+
+### ⚡ Power Platform
+![Power Apps Code Apps](https://img.shields.io/badge/Power%20Apps-Code%20Apps-742774?style=for-the-badge) ![Power Apps Canvas](https://img.shields.io/badge/Power%20Apps-Canvas-742774?style=for-the-badge) ![Power Fx](https://img.shields.io/badge/Power%20Fx-742774?style=for-the-badge) ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge) ![Dataverse](https://img.shields.io/badge/Dataverse-088142?style=for-the-badge) ![Custom Connectors](https://img.shields.io/badge/Custom%20Connectors-0078D4?style=for-the-badge) ![SharePoint](https://img.shields.io/badge/SharePoint-038387?style=for-the-badge)
 
 ### 🔤 Languages
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
