@@ -2,7 +2,7 @@
 
 ## ⭐️ Power Platform Developer by day, hobbyist app and game dev by night.
 
-I build practical business tools, automation flows and data-driven apps using TypeScript, Dataverse, Power Automate, Node.js and the wider Power Platform. Outside work, I make small apps, experiments and games across Python, C#, JavaScript, Unreal Engine and Godot.
+At work I build and maintain Power Apps for client businesses, mostly TypeScript code apps and legacy Canvas Apps on Dataverse, tied together with Power Automate, custom connectors and SharePoint. Outside work, I make small apps, experiments and games across Python, C#, JavaScript, Unreal Engine and Godot.
 
 I like projects that mix logic, data, UI polish and a bit of chaos. Open source enthusiast.
 
