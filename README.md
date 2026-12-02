@@ -15,6 +15,8 @@ Data science, machine learning, statistical analysis, game dev, full-stack devel
 - [Sound Stars](https://lanthanum89.github.io/Sound-Stars/) (WIP): phonics flashcards for the UK Year 1 phonics screening check ([repo](https://github.com/Lanthanum89/Sound-Stars))
 - [Sort Grid](https://lanthanum89.github.io/sort-grid/): F1-themed sorting algorithm visualiser with synchronised JavaScript, Python and C# source ([repo](https://github.com/Lanthanum89/sort-grid))
 - [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel chess with blobby characters instead of pieces, tablet-first PWA, plus a [football edition](https://lanthanum89.github.io/football-chess/) ([repo](https://github.com/Lanthanum89/squishy-chess))
+- [SoundTracks](https://lanthanum89.github.io/spotify-stats-app/): backend-free Spotify stats, with top tracks, artists, genres and recent listening ([repo](https://github.com/Lanthanum89/spotify-stats-app))
+- [Swim Progression App](https://lanthanum89.github.io/Swim-Progression-App/): log swims and watch your distance move along real-world routes like the English Channel ([repo](https://github.com/Lanthanum89/Swim-Progression-App))
 - [The Bindicator](https://lanthanum89.github.io/the-Bindicator/) (WIP): neighbourhood bin day checker with colour-coded collections and a full calendar ([repo](https://github.com/Lanthanum89/the-Bindicator))
 - [Audio Visualiser](https://github.com/Lanthanum89/audio-visualiser): local, installable visualiser for whatever the computer is playing
 
