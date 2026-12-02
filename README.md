@@ -12,12 +12,11 @@ Parent of a young child with Type 1 Diabetes. Interested in diabetes data, CGM i
 Data science, machine learning, statistical analysis, game dev, full-stack development and quantum computing. 
 
 ### Recent projects
-- [T1D Football Academy](https://lanthanum89.github.io/t1d-football-academy/): installable football-themed learning app for young children living with type 1 diabetes ([repo](https://github.com/Lanthanum89/t1d-football-academy))
 - [Sound Stars](https://lanthanum89.github.io/Sound-Stars/) (WIP): phonics flashcards for the UK Year 1 phonics screening check ([repo](https://github.com/Lanthanum89/Sound-Stars))
-- [ThinkStation](https://lanthanum89.github.io/ThinkStation/): retro puzzle game inspired by 1990s electronic tabletop games, with timed word, number and conundrum rounds ([repo](https://github.com/Lanthanum89/ThinkStation))
 - [Sort Grid](https://lanthanum89.github.io/sort-grid/): F1-themed sorting algorithm visualiser with synchronised JavaScript, Python and C# source ([repo](https://github.com/Lanthanum89/sort-grid))
 - [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel chess with blobby characters instead of pieces, tablet-first PWA, plus a [football edition](https://lanthanum89.github.io/football-chess/) ([repo](https://github.com/Lanthanum89/squishy-chess))
-- [The Bindicator](https://lanthanum89.github.io/the-Bindicator/) (WIP): neighbourhood bin day checker with colour-coded collections and a full calendar ([repo](https://github.com/Lanthanum89/the-Bindicator))
+- [SoundTracks](https://lanthanum89.github.io/spotify-stats-app/): backend-free Spotify stats, with top tracks, artists, genres and recent listening ([repo](https://github.com/Lanthanum89/spotify-stats-app))
+- [Swim Progression App](https://lanthanum89.github.io/Swim-Progression-App/): log swims and watch your distance move along real-world routes like the English Channel ([repo](https://github.com/Lanthanum89/Swim-Progression-App))
 - [Audio Visualiser](https://github.com/Lanthanum89/audio-visualiser): local, installable visualiser for whatever the computer is playing
 
 ### Background
