@@ -4,7 +4,7 @@
 
 At work I build and maintain Power Apps for client businesses, mostly TypeScript code apps and legacy Canvas Apps on Dataverse, tied together with Power Automate, custom connectors and SharePoint. Outside work, I make small apps, experiments and games across TypeScript, JavaScript, Python and C#.
 
-I like projects that mix logic, data, UI polish and a bit of chaos. Open source enthusiast.
+I like projects that mix logic, data, UI polish and a bit of chaos. Open source enthusiast. Linux-lover (Kubuntu/Bazzite).
 
 Parent of a young child with Type 1 Diabetes. Interested in diabetes data, CGM integrations, and assistive tech for chronic condition management.
 
