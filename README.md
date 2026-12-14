@@ -12,17 +12,17 @@ Parent of a young child with Type 1 diabetes. Interested in diabetes data, CGM i
 Data science, machine learning, statistical analysis, game dev, full-stack development and quantum computing.
 
 ### Currently developing
-- [Closedown](https://github.com/Lanthanum89/closedown): cosy narrative game about the last winter of a regional teletext service in 1994, made in Godot
+- **Closedown**: cosy narrative game about the last winter of a regional teletext service in 1994, made in Godot ([repo](https://github.com/Lanthanum89/closedown))
 - [Penalty Star](https://lanthanum89.github.io/penalty-star/): penalty shoot-out game for young children, made in Godot with an installable web version ([repo](https://github.com/Lanthanum89/penalty-star))
-- [Cozy Diorama](https://github.com/Lanthanum89/cozy-diorama): relaxing pixel-art diorama maker in Godot, with all the art and sound generated in code. Plays on Android tablets too
+- **Cozy Diorama**: relaxing pixel-art diorama maker in Godot, with all the art and sound generated in code. Plays on Android tablets too ([repo](https://github.com/Lanthanum89/cozy-diorama))
 - [Sound Stars](https://lanthanum89.github.io/Sound-Stars/): phonics flashcards for the UK Year 1 phonics screening check ([repo](https://github.com/Lanthanum89/Sound-Stars))
 
 ### Recent projects
 - [Sort Grid](https://lanthanum89.github.io/sort-grid/): F1-themed sorting algorithm visualiser, with synchronised source in JavaScript, Python and C# ([repo](https://github.com/Lanthanum89/sort-grid))
-- [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel, tablet-first chess PWA with blobby characters instead of pieces, plus a [football edition](https://lanthanum89.github.io/football-chess/) ([repo](https://github.com/Lanthanum89/squishy-chess))
+- [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel, tablet-first chess PWA with blobby characters instead of pieces, plus a [football edition](https://lanthanum89.github.io/football-chess/) ([repo](https://github.com/Lanthanum89/squishy-chess), [football repo](https://github.com/Lanthanum89/football-chess))
 - [SoundTracks](https://lanthanum89.github.io/spotify-stats-app/): backend-free Spotify stats showing top tracks, artists, genres and recent listening ([repo](https://github.com/Lanthanum89/spotify-stats-app))
 - [Swim Progression App](https://lanthanum89.github.io/Swim-Progression-App/): log swims and watch your distance move along real-world routes like the English Channel ([repo](https://github.com/Lanthanum89/Swim-Progression-App))
-- [Audio Visualiser](https://github.com/Lanthanum89/audio-visualiser): local, installable visualiser for whatever your computer is playing
+- **Audio Visualiser**: local, installable visualiser for whatever your computer is playing ([repo](https://github.com/Lanthanum89/audio-visualiser))
 
 ### Background
 Chemistry graduate turned developer, combining analytical precision with creative problem-solving.
