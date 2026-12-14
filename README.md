@@ -22,7 +22,6 @@ Data science, machine learning, statistical analysis, game dev, full-stack devel
 - [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel, tablet-first chess PWA with blobby characters instead of pieces, plus a [football edition](https://lanthanum89.github.io/football-chess/) ([repo](https://github.com/Lanthanum89/squishy-chess), [football repo](https://github.com/Lanthanum89/football-chess))
 - [SoundTracks](https://lanthanum89.github.io/spotify-stats-app/): backend-free Spotify stats showing top tracks, artists, genres and recent listening ([repo](https://github.com/Lanthanum89/spotify-stats-app))
 - [Swim Progression App](https://lanthanum89.github.io/Swim-Progression-App/): log swims and watch your distance move along real-world routes like the English Channel ([repo](https://github.com/Lanthanum89/Swim-Progression-App))
-- **Audio Visualiser**: local, installable visualiser for whatever your computer is playing ([repo](https://github.com/Lanthanum89/audio-visualiser))
 
 ### Background
 Chemistry graduate turned developer, combining analytical precision with creative problem-solving.
