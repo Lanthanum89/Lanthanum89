@@ -12,6 +12,9 @@ Parent of a young child with Type 1 diabetes. Interested in diabetes data, CGM i
 Data science, machine learning, statistical analysis, game dev, full-stack development and quantum computing.
 
 ### Recent projects
+- [Closedown](https://github.com/Lanthanum89/closedown) (WIP): cosy narrative game about the last winter of a regional teletext service in 1994, made in Godot
+- [Penalty Star](https://github.com/Lanthanum89/penalty-star): penalty shoot-out game for young children, made in Godot with an installable web version
+- [Cozy Diorama](https://github.com/Lanthanum89/cozy-diorama): relaxing pixel-art diorama maker in Godot, with all the art and sound generated in code. Plays on Android tablets too
 - [Sound Stars](https://lanthanum89.github.io/Sound-Stars/) (WIP): phonics flashcards for the UK Year 1 phonics screening check ([repo](https://github.com/Lanthanum89/Sound-Stars))
 - [Sort Grid](https://lanthanum89.github.io/sort-grid/): F1-themed sorting algorithm visualiser, with synchronised source in JavaScript, Python and C# ([repo](https://github.com/Lanthanum89/sort-grid))
 - [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel, tablet-first chess PWA with blobby characters instead of pieces, plus a [football edition](https://lanthanum89.github.io/football-chess/) ([repo](https://github.com/Lanthanum89/squishy-chess))
