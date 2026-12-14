@@ -2,28 +2,28 @@
 
 ## ⭐️ Power Platform Developer by day, hobbyist app and game dev by night.
 
-At work I build and maintain Power Apps for client businesses, mostly TypeScript code apps and legacy Canvas Apps on Dataverse, tied together with Power Automate, custom connectors and SharePoint. Outside work, I make small apps, experiments and games across TypeScript, JavaScript, Python and C#. I am also experimenting with game dev using the Godot Engine. 
+At work I build and maintain Power Apps for client businesses: mostly TypeScript code apps and legacy Canvas Apps on Dataverse, connected with Power Automate, custom connectors and SharePoint. Outside work, I build small apps, experiments and games in TypeScript, JavaScript, Python and C#, and I'm currently experimenting with game dev in Godot.
 
-I like projects that mix logic, data, UI polish and a bit of chaos. Open source enthusiast. Linux-lover (Kubuntu/Bazzite).
+I like projects that mix logic, data, UI polish and a bit of chaos. Open source enthusiast and Linux lover (Kubuntu/Bazzite).
 
-Parent of a young child with Type 1 Diabetes. Interested in diabetes data, CGM integrations, and assistive tech for chronic condition management.
+Parent of a young child with Type 1 diabetes. Interested in diabetes data, CGM integrations and assistive tech for managing chronic conditions.
 
 ### Interested in
-Data science, machine learning, statistical analysis, game dev, full-stack development and quantum computing. 
+Data science, machine learning, statistical analysis, game dev, full-stack development and quantum computing.
 
 ### Recent projects
 - [Sound Stars](https://lanthanum89.github.io/Sound-Stars/) (WIP): phonics flashcards for the UK Year 1 phonics screening check ([repo](https://github.com/Lanthanum89/Sound-Stars))
-- [Sort Grid](https://lanthanum89.github.io/sort-grid/): F1-themed sorting algorithm visualiser with synchronised JavaScript, Python and C# source ([repo](https://github.com/Lanthanum89/sort-grid))
-- [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel chess with blobby characters instead of pieces, tablet-first PWA, plus a [football edition](https://lanthanum89.github.io/football-chess/) ([repo](https://github.com/Lanthanum89/squishy-chess))
-- [SoundTracks](https://lanthanum89.github.io/spotify-stats-app/): backend-free Spotify stats, with top tracks, artists, genres and recent listening ([repo](https://github.com/Lanthanum89/spotify-stats-app))
+- [Sort Grid](https://lanthanum89.github.io/sort-grid/): F1-themed sorting algorithm visualiser, with synchronised source in JavaScript, Python and C# ([repo](https://github.com/Lanthanum89/sort-grid))
+- [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel, tablet-first chess PWA with blobby characters instead of pieces, plus a [football edition](https://lanthanum89.github.io/football-chess/) ([repo](https://github.com/Lanthanum89/squishy-chess))
+- [SoundTracks](https://lanthanum89.github.io/spotify-stats-app/): backend-free Spotify stats showing top tracks, artists, genres and recent listening ([repo](https://github.com/Lanthanum89/spotify-stats-app))
 - [Swim Progression App](https://lanthanum89.github.io/Swim-Progression-App/): log swims and watch your distance move along real-world routes like the English Channel ([repo](https://github.com/Lanthanum89/Swim-Progression-App))
-- [Audio Visualiser](https://github.com/Lanthanum89/audio-visualiser): local, installable visualiser for whatever the computer is playing
+- [Audio Visualiser](https://github.com/Lanthanum89/audio-visualiser): local, installable visualiser for whatever your computer is playing
 
 ### Background
-Chemistry graduate turned developer, mixing analytical precision with creative problem-solving.
+Chemistry graduate turned developer, combining analytical precision with creative problem-solving.
 
 ### Fun fact
-Once won a poetry competition about hybrid buses...
+Once won a poetry competition with a poem about hybrid buses.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/codermumuk) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laura-norwood-4024a525b/) 
