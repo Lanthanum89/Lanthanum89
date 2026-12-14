@@ -18,6 +18,7 @@ Data science, machine learning, statistical analysis, game dev, full-stack devel
 - [Sound Stars](https://lanthanum89.github.io/Sound-Stars/): phonics flashcards for the UK Year 1 phonics screening check ([repo](https://github.com/Lanthanum89/Sound-Stars))
 
 ### Recent projects
+- [Arsenal 2025/26 in data](https://lanthanum89.github.io/arsenal-2025-26-analysis/): how Arsenal won the Premier League and how much of it was luck, with a match model, an 18-page report and a live 2026/27 forecast that refreshes twice a week ([repo](https://github.com/Lanthanum89/arsenal-2025-26-analysis))
 - [Sort Grid](https://lanthanum89.github.io/sort-grid/): F1-themed sorting algorithm visualiser, with synchronised source in JavaScript, Python and C# ([repo](https://github.com/Lanthanum89/sort-grid))
 - [Squishy Chess](https://lanthanum89.github.io/squishy-chess/): pastel, tablet-first chess PWA with blobby characters instead of pieces, plus a [football edition](https://lanthanum89.github.io/football-chess/) ([repo](https://github.com/Lanthanum89/squishy-chess), [football repo](https://github.com/Lanthanum89/football-chess))
 - [SoundTracks](https://lanthanum89.github.io/spotify-stats-app/): backend-free Spotify stats showing top tracks, artists, genres and recent listening ([repo](https://github.com/Lanthanum89/spotify-stats-app))
