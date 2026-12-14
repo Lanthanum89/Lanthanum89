@@ -13,7 +13,7 @@ Data science, machine learning, statistical analysis, game dev, full-stack devel
 
 ### Currently developing
 - [Closedown](https://github.com/Lanthanum89/closedown): cosy narrative game about the last winter of a regional teletext service in 1994, made in Godot
-- [Penalty Star](https://github.com/Lanthanum89/penalty-star): penalty shoot-out game for young children, made in Godot with an installable web version
+- [Penalty Star](https://lanthanum89.github.io/penalty-star/): penalty shoot-out game for young children, made in Godot with an installable web version ([repo](https://github.com/Lanthanum89/penalty-star))
 - [Cozy Diorama](https://github.com/Lanthanum89/cozy-diorama): relaxing pixel-art diorama maker in Godot, with all the art and sound generated in code. Plays on Android tablets too
 - [Sound Stars](https://lanthanum89.github.io/Sound-Stars/): phonics flashcards for the UK Year 1 phonics screening check ([repo](https://github.com/Lanthanum89/Sound-Stars))
 
