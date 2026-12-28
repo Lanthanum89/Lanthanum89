@@ -16,6 +16,7 @@ Data science, machine learning, statistical analysis, game dev, full-stack devel
 - [Penalty Star](https://lanthanum89.github.io/penalty-star/): penalty shoot-out game for young children, made in Godot with an installable web version ([repo](https://github.com/Lanthanum89/penalty-star))
 - **Cozy Diorama**: relaxing pixel-art diorama maker in Godot, with all the art and sound generated in code. Plays on Android tablets too ([repo](https://github.com/Lanthanum89/cozy-diorama))
 - [Sound Stars](https://lanthanum89.github.io/Sound-Stars/): phonics flashcards for the UK Year 1 phonics screening check ([repo](https://github.com/Lanthanum89/Sound-Stars))
+- **CGM Glance**: Android app that shows glucose readings from a Nocturne share link, with a home screen widget and the reading in the status bar ([repo](https://github.com/Lanthanum89/cgm-glance))
 
 ### Recent projects
 - [Arsenal 2025/26 in data](https://lanthanum89.github.io/arsenal-2025-26-analysis/): how Arsenal won the Premier League and how much of it was luck, with a match model, an 18-page report and a live 2026/27 forecast that refreshes twice a week ([repo](https://github.com/Lanthanum89/arsenal-2025-26-analysis))
