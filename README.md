@@ -62,7 +62,7 @@ Once won a poetry competition with a poem about hybrid buses.
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Lanthanum89&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Lanthanum89&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Lanthanum89&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![What I build with: lines of code by language across my public repos](https://lanthanum89.github.io/Portfolio/languages.svg)](https://lanthanum89.github.io/Portfolio/#languages)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
