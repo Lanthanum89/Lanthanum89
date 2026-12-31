@@ -19,7 +19,7 @@ Data science, machine learning, statistical analysis, game dev, full-stack devel
 - **Cozy Diorama**: relaxing pixel-art diorama maker in Godot, with all the art and sound generated in code. Plays on Android tablets too ([repo](https://github.com/Lanthanum89/cozy-diorama))
 - [Sound Stars](https://lanthanum89.github.io/Sound-Stars/): phonics flashcards for the UK Year 1 phonics screening check ([repo](https://github.com/Lanthanum89/Sound-Stars))
 - **Game Ledger**: local-first Steam library and playtime dashboard, with a TypeScript collector, SQLite and a React overview. Private for now
-- **CGM Glance**: Android app that shows glucose readings from a Nocturne share link, with a home screen widget and the reading in the status bar ([repo](https://github.com/Lanthanum89/cgm-glance))
+- **CGM Glance**: Android app that shows glucose readings from a Nocturne share link, with a home screen widget and the reading in the status bar, plus **Kick-off Glance**, a football-themed version for young children ([repo](https://github.com/Lanthanum89/cgm-glance), [Kick-off repo](https://github.com/Lanthanum89/kickoff-glance))
 
 ### Recent projects
 - [Arsenal 2025/26 in data](https://lanthanum89.github.io/arsenal-2025-26-analysis/): how Arsenal won the Premier League and how much of it was luck, with a match model, an 18-page report and a live 2026/27 forecast that refreshes twice a week ([repo](https://github.com/Lanthanum89/arsenal-2025-26-analysis))
